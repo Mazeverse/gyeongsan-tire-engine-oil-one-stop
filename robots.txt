@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://gyeongsan-tire-engine-oil-one-stop.vercel.app/sitemap.xml

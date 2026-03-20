@@ -1,401 +1,70 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>경산 타이어 엔진오일 한곳에서 | 타이어테크 경산점 넥센타이어</title>
-  <meta name="description" content="경산에서 타이어와 엔진오일 교환을 한곳에서 해결하세요. 타이어테크 경산점(넥센타이어 경산점)은 빠르고 정확한 작업과 잔유 제거까지 신경 쓰는 엔진오일 교환 서비스를 제공합니다." />
-  <meta name="keywords" content="경산 타이어, 경산 엔진오일, 경산 타이어 교체, 경산 엔진오일 교환, 타이어테크 경산점, 넥센타이어 경산점, 경산 자동차 정비, 경산 원스톱 정비" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="author" content="타이어테크 경산점" />
-  <meta name="theme-color" content="#233a78" />
-  <meta name="google-site-verification" content="BtBII3918J1J9BnNiNfjVaPn0QXfIj5xoi1G_8qtFk4" />
-  <meta name="naver-site-verification" content="f28f86b7853e4f6704297b86d7def790b41e00e4" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="ko_KR" />
-  <meta property="og:title" content="경산 타이어 엔진오일 한곳에서 | 타이어테크 경산점 넥센타이어" />
-  <meta property="og:description" content="경산에서 타이어와 엔진오일 교환을 한곳에서 해결하세요. 빠르고 정확한 작업, 잔유 제거까지 신경 쓰는 타이어테크 경산점입니다." />
-  <meta property="og:site_name" content="타이어테크 경산점" />
-  <meta property="og:url" content="https://gyeongsan-tire-engine-oil-one-stop.vercel.app/" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="경산 타이어 엔진오일 한곳에서 | 타이어테크 경산점" />
-  <meta name="twitter:description" content="경산에서 타이어와 엔진오일 교환을 한곳에서 가능한 매장. 타이어테크 경산점." />
-
-  <link rel="canonical" href="https://gyeongsan-tire-engine-oil-one-stop.vercel.app/" />
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "AutoRepair",
-    "name": "타이어테크 경산점",
-    "alternateName": "넥센타이어 경산점",
-    "url": "https://gyeongsan-tire-engine-oil-one-stop.vercel.app/",
-    "telephone": "053-852-2577",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "경산시 원효로 112 아람빌딩 1층",
-      "addressLocality": "경산시",
-      "addressCountry": "KR"
-    },
-    "description": "경산에서 타이어와 엔진오일 교환을 한곳에서 가능한 매장. 빠르고 정확한 작업과 엔진오일 교환 시 잔유 제거에 신경 씁니다.",
-    "areaServed": "경산",
-    "priceRange": "₩₩"
-  }
-  </script>
-  <style>
-    :root {
-      --bg: #f4f7fb;
-      --card: rgba(255,255,255,0.88);
-      --primary: #233a78;
-      --primary-2: #3c59a8;
-      --accent: #ffcf4b;
-      --text: #1e2430;
-      --muted: #5b6475;
-      --line: rgba(35,58,120,0.1);
-      --shadow: 0 18px 40px rgba(35,58,120,0.12);
-      --radius: 24px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(circle at top left, rgba(255, 207, 75, 0.26), transparent 26%),
-        radial-gradient(circle at right 10% top 12%, rgba(60, 89, 168, 0.14), transparent 20%),
-        linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
-      line-height: 1.6;
-    }
-
-    .wrap {
-      width: min(1120px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 32px 0 64px;
-    }
-
-    .hero {
-      display: grid;
-      gap: 22px;
-      padding: 24px 0 18px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      width: fit-content;
-      padding: 10px 16px;
-      background: rgba(35,58,120,0.08);
-      color: var(--primary);
-      border: 1px solid rgba(35,58,120,0.08);
-      border-radius: 999px;
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(32px, 5vw, 54px);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-    }
-
-    .hero p {
-      margin: 0;
-      max-width: 760px;
-      font-size: clamp(16px, 2vw, 19px);
-      color: var(--muted);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 22px;
-      align-items: stretch;
-      margin-top: 20px;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 26px;
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(16px);
-    }
-
-    .card h2, .card h3 {
-      margin: 0 0 14px;
-      letter-spacing: -0.02em;
-    }
-
-    .title-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 12px;
-    }
-
-    .title-row .pill {
-      padding: 8px 12px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent), #ffe6a0);
-      color: #554000;
-      font-size: 13px;
-      font-weight: 800;
-      white-space: nowrap;
-    }
-
-    .feature-list {
-      display: grid;
-      gap: 12px;
-      margin-top: 18px;
-    }
-
-    .feature {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      padding: 14px 16px;
-      background: #fff;
-      border-radius: 18px;
-      border: 1px solid rgba(35,58,120,0.08);
-    }
-
-    .feature .icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 14px;
-      display: grid;
-      place-items: center;
-      background: rgba(35,58,120,0.1);
-      color: var(--primary);
-      font-weight: 800;
-      flex: 0 0 auto;
-    }
-
-    .feature strong {
-      display: block;
-      margin-bottom: 2px;
-      font-size: 16px;
-    }
-
-    .feature span {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .info-box {
-      display: grid;
-      gap: 12px;
-      margin-top: 12px;
-    }
-
-    .info-item {
-      padding: 16px;
-      border-radius: 18px;
-      background: #fff;
-      border: 1px solid rgba(35,58,120,0.08);
-    }
-
-    .label {
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--primary-2);
-      margin-bottom: 6px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .value {
-      font-size: 16px;
-      font-weight: 600;
-      word-break: keep-all;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
-    }
-
-    .btn {
-      appearance: none;
-      border: 0;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 14px 18px;
-      border-radius: 16px;
-      font-weight: 800;
-      font-size: 15px;
-      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
-    }
-
-    .btn:hover { transform: translateY(-1px); }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--primary), var(--primary-2));
-      color: #fff;
-      box-shadow: 0 12px 26px rgba(35,58,120,0.22);
-    }
-    .btn-secondary {
-      background: #fff;
-      color: var(--primary);
-      border: 1px solid rgba(35,58,120,0.12);
-    }
-
-    .notice {
-      margin-top: 16px;
-      padding: 14px 16px;
-      border-radius: 16px;
-      background: rgba(255, 207, 75, 0.2);
-      color: #5d4a11;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .footer {
-      margin-top: 18px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .seo-copy {
-      margin-top: 22px;
-      padding: 18px 20px;
-      background: #ffffff;
-      border-radius: 18px;
-      border: 1px dashed rgba(35,58,120,0.16);
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    @media (max-width: 860px) {
-      .grid { grid-template-columns: 1fr; }
-      .card { padding: 22px; }
-      .wrap { width: min(100% - 20px, 1120px); }
-      .actions .btn { flex: 1 1 100%; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>경산 타이어 엔진오일 한곳에서 | 타이어테크 경산점</title>
+<meta name="description" content="경산에서 타이어와 엔진오일 교환을 한곳에서 해결하세요. 타이어테크 경산점은 빠르고 정확한 작업과 잔유 제거까지 신경 씁니다.">
+<link rel="canonical" href="https://gyeongsan-tire-engine-oil-one-stop.vercel.app/">
+<meta property="og:title" content="경산 타이어 엔진오일 한곳에서">
+<meta property="og:description" content="타이어와 엔진오일 교환을 한곳에서!">
+<meta property="og:url" content="https://gyeongsan-tire-engine-oil-one-stop.vercel.app/">
+<style>
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif;
+    margin:0; background:#f5f7fb;
+}
+.container {
+    max-width:800px; margin:40px auto; padding:20px;
+}
+.card {
+    background:#fff; border-radius:20px; overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+img { width:100%; display:block; }
+.content { padding:25px; }
+h1 { font-size:22px; margin-bottom:15px; }
+p { color:#555; line-height:1.6; }
+.info {
+    margin-top:20px; padding:15px; background:#f0f4ff;
+    border-radius:12px;
+}
+button {
+    margin-top:10px; padding:10px 14px;
+    border:none; background:#3b82f6; color:white;
+    border-radius:8px; cursor:pointer;
+}
+</style>
+<script>
+function copyAddress() {
+    navigator.clipboard.writeText("경산시 원효로 112 아람빌딩 1층");
+    alert("주소가 복사되었습니다");
+}
+</script>
 </head>
 <body>
-  <main class="wrap">
-    <section class="hero" aria-label="메인 소개">
-      <span class="badge">경산 타이어 · 엔진오일 원스톱 서비스</span>
-      <h1>경산 타이어와 엔진오일<br />한곳에서 가능한 곳</h1>
-      <p>
-        타이어테크 경산점(넥센타이어 경산점)에서는 <strong>타이어 교환과 엔진오일 교환을 한곳에서</strong>
-        편하게 작업하실 수 있습니다. 친절하고 빠르고 정확하게, 엔진오일 교환 시에는
-        <strong>잔유 제거를 최대한으로 신경 써서</strong> 작업해드립니다.
-      </p>
-    </section>
+<div class="container">
+<div class="card">
+<img src="tire-engine-oil.jpg" alt="경산 타이어 엔진오일 교환 작업 이미지">
+<div class="content">
+<h1>경산 타이어와 엔진오일 한곳에서 가능한곳</h1>
+<p>
+타이어테크 경산점(넥센타이어 경산점)에서는<br>
+엔진오일과 타이어 교환을 한곳에서 작업이 가능합니다.<br><br>
+친절하고 빠르고 정확하게,<br>
+엔진오일 교환시 잔유제거를 최대한으로 진행합니다.
+</p>
 
-    <section class="grid" aria-label="서비스 및 매장 정보">
-      <article class="card">
-        <div class="title-row">
-          <h2>한곳에서 편하게 해결하세요</h2>
-          <span class="pill">One-stop</span>
-        </div>
-        <p style="margin:0;color:var(--muted);font-size:16px;">
-          경산에서 타이어와 엔진오일을 각각 따로 맡길 필요 없이, 한 번 방문으로 효율적으로 작업 가능한 매장입니다.
-        </p>
+<div class="info">
+<strong>매장 정보</strong><br>
+타이어테크 경산점<br>
+경산시 원효로 112 아람빌딩 1층<br>
+<button onclick="copyAddress()">주소 복사</button><br><br>
+연락처: 053-852-2577
+</div>
 
-        <div class="feature-list">
-          <div class="feature">
-            <div class="icon">01</div>
-            <div>
-              <strong>타이어 교환 + 엔진오일 교환</strong>
-              <span>차량 관리에 필요한 핵심 작업을 한곳에서 빠르게 진행합니다.</span>
-            </div>
-          </div>
-          <div class="feature">
-            <div class="icon">02</div>
-            <div>
-              <strong>친절하고 정확한 작업</strong>
-              <span>불필요한 설명 없이도 이해하기 쉽게 안내하고, 꼼꼼하게 작업합니다.</span>
-            </div>
-          </div>
-          <div class="feature">
-            <div class="icon">03</div>
-            <div>
-              <strong>엔진오일 잔유 제거 신경</strong>
-              <span>엔진오일 교환 시 잔유를 최대한 줄일 수 있도록 세심하게 작업합니다.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="seo-copy">
-          경산 타이어 교체, 경산 엔진오일 교환, 경산 타이어와 엔진오일 한곳에서 가능한 곳을 찾고 계셨다면,
-          타이어테크 경산점을 편하게 방문해보세요.
-        </div>
-      </article>
-
-      <aside class="card">
-        <h3>매장 정보</h3>
-        <div class="info-box">
-          <div class="info-item">
-            <div class="label">매장명</div>
-            <div class="value">타이어테크 경산점 (넥센타이어 경산점)</div>
-          </div>
-          <div class="info-item">
-            <div class="label">주소</div>
-            <div class="value" id="addressText">경산시 원효로 112 아람빌딩 1층</div>
-          </div>
-          <div class="info-item">
-            <div class="label">연락처</div>
-            <div class="value"><a href="tel:0538522577" style="color:inherit;text-decoration:none;">053-852-2577</a></div>
-          </div>
-        </div>
-
-        <div class="actions">
-          <button class="btn btn-primary" id="copyBtn" type="button">주소 복사</button>
-          <a class="btn btn-secondary" href="tel:0538522577">전화 걸기</a>
-          <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://map.naver.com/p/search/%EA%B2%BD%EC%82%B0%EC%8B%9C%20%EC%9B%90%ED%9A%A8%EB%A1%9C%20112%20%EC%95%84%EB%9E%8C%EB%B9%8C%EB%94%A9%201%EC%B8%B5">네이버지도</a>
-          <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EC%82%B0%EC%8B%9C+%EC%9B%90%ED%9A%A8%EB%A1%9C+112+%EC%95%84%EB%9E%8C%EB%B9%8C%EB%94%A9+1%EC%B8%B5">구글지도</a>
-        </div>
-
-        <div class="notice" id="copyNotice" aria-live="polite">
-          방문 전 전화 문의하시면 더 빠르게 안내받으실 수 있습니다.
-        </div>
-      </aside>
-    </section>
-
-    <div class="footer">
-      경산 타이어 · 경산 엔진오일 · 타이어테크 경산점
-    </div>
-  </main>
-
-  <script>
-    const copyBtn = document.getElementById('copyBtn');
-    const copyNotice = document.getElementById('copyNotice');
-    const address = document.getElementById('addressText').textContent.trim();
-
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(address);
-        copyNotice.textContent = '주소가 복사되었습니다: ' + address;
-        copyBtn.textContent = '복사 완료';
-        setTimeout(() => {
-          copyBtn.textContent = '주소 복사';
-          copyNotice.textContent = '방문 전 전화 문의하시면 더 빠르게 안내받으실 수 있습니다.';
-        }, 2200);
-      } catch (error) {
-        copyNotice.textContent = '복사에 실패했습니다. 주소를 길게 눌러 직접 복사해주세요.';
-      }
-    });
-  </script>
+</div>
+</div>
+</div>
 </body>
 </html>
